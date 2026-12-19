@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Aminur
 
-<!--
-**aminurwp/aminurwp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+WordPress Speed Optimization specialist. I have been building and fixing WordPress sites since 2011, and for the last years I have focused on making them fast.
 
-Here are some ideas to get you started:
+- 15+ years with WordPress, 800+ sites optimized, including large WooCommerce stores
+- Goal on every project: 90+ Google PageSpeed scores on mobile and desktop, without breaking the design or features
+- Core Web Vitals work: LCP, CLS and INP fixes, caching, image and font optimization, database cleanup
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### PressVelo
+
+I run **[PressVelo](https://pressvelo.com/)**, a WordPress speed optimization service.
+
+- [Free WordPress speed audit](https://pressvelo.com/speed-test/)
+- [Case studies](https://pressvelo.com/case-studies/)
+- [Blog](https://pressvelo.com/blog/)
